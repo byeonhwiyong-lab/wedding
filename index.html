@@ -47,12 +47,12 @@ p{margin:0}
 <div class="ov">
 <p class="top">WEDDING INVITATION</p>
 <h1 class="script" aria-label="We are getting married"><span>We are</span><span>getting</span><span>married</span></h1>
-<p class="bot">CHUNGKI AND BOMICHAN<br>2027. 04. 08 THU 4:00 PM</p>
+<p class="bot">CHUNGKI AND BOMICHAN<br>2027. 04. 28 WED 4:00 PM</p>
 </div>
 </header>
 <div class="intro">
 <p class="names">윤충기<span>&amp;</span>김보미찬</p>
-<p class="when">2027년 4월 8일 목요일 오후 4시<br>예식장 미정</p>
+<p class="when">2027년 4월 28일 수요일 오후 4시<br>예식장 미정</p>
 </div>
 
 <style>
@@ -108,8 +108,8 @@ p{margin:0}
 </style>
 <div class="cal-band">
 <h2>APRIL 2027</h2>
-<p style="margin-top:14px;color:var(--soft);font-size:14px">2027년 4월 8일 목요일 오후 4시</p>
-<div class="cal" id="cal" aria-label="2027년 4월 달력, 8일 결혼식"></div>
+<p style="margin-top:14px;color:var(--soft);font-size:14px">2027년 4월 28일 수요일 오후 4시</p>
+<div class="cal" id="cal" aria-label="2027년 4월 달력, 28일 결혼식"></div>
 <p class="dday" id="dday"></p>
 </div>
 
@@ -164,11 +164,11 @@ details[open] summary::after{transform:rotate(-135deg)}
   for (let i=0;i<4;i++) html += '<div aria-hidden="true"></div>';
   for (let d=1; d<=30; d++){
     const col=(d+3)%7;
-    html += `<div class="${col===0?'sun ':''}${d===8?'on':''}">${d}</div>`;
+    html += `<div class="${col===0?'sun ':''}${d===28?'on':''}">${d}</div>`;
   }
   cal.innerHTML = html;
 
-  const wed = new Date(2027,3,8);
+  const wed = new Date(2027,3,28);
   const now = new Date(); const today = new Date(now.getFullYear(),now.getMonth(),now.getDate());
   const left = Math.round((wed - today)/86400000);
   const dd = document.getElementById('dday');
